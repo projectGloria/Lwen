@@ -38,7 +38,7 @@ jobs:
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force app-dist | Out-Null
-          Copy-Item src-tauri/target/x86_64-pc-windows-msvc/release/lwen.exe app-dist/
+          Copy-Item src-tauri/target/x86_64-pc-windows-msvc/release/Lwen.exe app-dist/
 
       - name: Download the WebView2 bootstrapper
         shell: pwsh
